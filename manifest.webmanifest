@@ -1,0 +1,19 @@
+{
+  "name": "بَيان — رفيقك القرآني",
+  "short_name": "بَيان",
+  "description": "تلاوة ومصحف مجوّد وتفسير وحديث ومواقيت وقبلة وأذكار في مكان واحد.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0b1730",
+  "theme_color": "#0b1730",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
